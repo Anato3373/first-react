@@ -1,13 +1,7 @@
-import type React from 'react'
-
-interface WelcomProps {
+interface WelcomeProps {
     name: string
 }
 
-export const Welcome: React.FC<WelcomProps> = ({ name }) => {
-    return (
-        <>
-            <div className="welcome">Добро пожаловать, {name}!</div>
-        </>
-    )
+export function Welcome({ name }: WelcomeProps) {
+    return <div className="welcome">Добро пожаловать, {name}!</div>
 }
