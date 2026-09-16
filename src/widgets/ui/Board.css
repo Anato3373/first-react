@@ -1,0 +1,28 @@
+.board-wrapper {
+    display: flex;
+    gap: 16px;
+}
+
+.board-backlog {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.board-todo {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.board-in_progress {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.board-done {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}

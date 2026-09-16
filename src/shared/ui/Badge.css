@@ -1,0 +1,23 @@
+.badge {
+    font-weight: 600;
+}
+
+.badge--default {
+    color: gray;
+}
+
+.badge--success {
+    color: green;
+}
+
+.badge--warning {
+    color: yellow;
+}
+
+.badge--danger {
+    color: red;
+}
+
+.badge--info {
+    color: blue;
+}

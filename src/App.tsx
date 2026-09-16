@@ -1,7 +1,8 @@
-import { Welcome } from '@/shared/ui/Welcome'
+import { Board } from '@/widgets/ui/Board'
+import { mockBoard } from '@/shared/lib/mock-data'
 
 function App() {
-    return <Welcome name="Anton"></Welcome>
+    return <Board board={mockBoard} />
 }
 
 export default App
